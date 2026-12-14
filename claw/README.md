@@ -34,7 +34,7 @@ The template can also be imported into online LaTeX editors such as [Overleaf](h
 
 This LaTeX template has already been used for numerous scientific publications, project presentations, and doctoral disputations.
 
-- [Relicensing Combined Datasets (ReCoDa) (Adrian Wilke, Arwa Bannoura, Axel-Cyrille Ngonga Ngomo)](https://de.slideshare.net/slideshow/relicensing-combined-datasets-recoda/242067548)
+- [EML4U: Erklärbares Maschinelles Lernen für interaktive episodische Updates von Modellen](https://eml4u.github.io/assets/img/EML4U_final_presentation.pdf)
 - [No Need to Be a Know-It-All: Fact Checking with Shallow Knowledge (Umair Qudus, Neha Pokharel, Michael Röder, Axel-Cyrille Ngonga Ngomo)](http://web.archive.org/web/20260808154539/https://papers.dice-research.org/2026/ESWC_shallknow/presentation/public.pdf)
 - [ANTS: Abstractive Entity Summarization in Knowledge Graphs (Asep Fajar Firmansyah, Hamada M. Zahera, Mohamed Ahmed Sherif, Diego Moussallem, Axel-Cyrille Ngonga Ngomo)](http://web.archive.org/web/20260808154539/https://papers.dice-research.org/2025/ESWC_ANTS/presentation/presentation_public.pdf)
 - [Evaluating Approximate Nearest Neighbour Search Systems on Knowledge Graph Embeddings (Gaurav Pandit, Michael Röder, Axel-Cyrille Ngonga Ngomo)](http://web.archive.org/web/20260808154539/https://papers.dice-research.org/2025/ESWC_ANN_Benchmark/presentation/presentation_public.pdf)
