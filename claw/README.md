@@ -1,6 +1,6 @@
 # Claw LaTeX Beamer Template
 
-**Contents:** [Features](#features) · [Configuration](#configuration) · [Diagrams](#diagrams) · [Colors](#colors) · [Tools](#tools)  
+**Contents:** [Features](#features) · [Usage](#usage) · [Configuration](#configuration) · [Diagrams](#diagrams) · [Colors](#colors) · [Tools](#tools)  
 **Deutsch:** [Deutsche Version](README.de.md)
 
 Claw is a clean, minimalist theme for [LaTeX Beamer](https://ctan.org/pkg/beamer) presentations. It ships with a complete example presentation, a coordinated color system, typographic presets, semantic text commands, TikZ graph styles, yEd palettes, and an Inkscape color-scheme source.
@@ -29,6 +29,26 @@ The template can also be imported into online LaTeX editors such as [Overleaf](h
 | Appendix color reference | Ready-made frames for all color groups |
 | References | Bibliography support with a dedicated frame |
 | Design assets | yEd palettes for diagrams and an Inkscape source for the color scheme |
+
+### Usage
+
+This LaTeX template has already been used for numerous scientific publications, project presentations, and doctoral disputations.
+
+- [Relicensing Combined Datasets (ReCoDa) (Adrian Wilke, Arwa Bannoura, Axel-Cyrille Ngonga Ngomo)](https://de.slideshare.net/slideshow/relicensing-combined-datasets-recoda/242067548)
+- [No Need to Be a Know-It-All: Fact Checking with Shallow Knowledge (Umair Qudus, Neha Pokharel, Michael Röder, Axel-Cyrille Ngonga Ngomo)](http://web.archive.org/web/20260808154539/https://papers.dice-research.org/2026/ESWC_shallknow/presentation/public.pdf)
+- [ANTS: Abstractive Entity Summarization in Knowledge Graphs (Asep Fajar Firmansyah, Hamada M. Zahera, Mohamed Ahmed Sherif, Diego Moussallem, Axel-Cyrille Ngonga Ngomo)](http://web.archive.org/web/20260808154539/https://papers.dice-research.org/2025/ESWC_ANTS/presentation/presentation_public.pdf)
+- [Evaluating Approximate Nearest Neighbour Search Systems on Knowledge Graph Embeddings (Gaurav Pandit, Michael Röder, Axel-Cyrille Ngonga Ngomo)](http://web.archive.org/web/20260808154539/https://papers.dice-research.org/2025/ESWC_ANN_Benchmark/presentation/presentation_public.pdf)
+- [Explainable Benchmarking through the Lense of Concept Learning (Quannian Zhang, Michael Röder, Nikit Srivastava, N'Dah Jean Kouagou, Axel-Cyrille Ngonga Ngomo)](http://web.archive.org/web/20260808154539/https://papers.dice-research.org/2025/KCAP_Explainable-QA-Benchmarking/presentation/presentation_public.pdf)
+- [Benchmarking Low-Resource Machine Translation Systems (Ana Alexandra Morim da Silva, Nikit Srivastava, Tatiana Moteu Ngoli, Michael Röder, Diego Moussallem, Axel-Cyrille Ngonga Ngomo)](http://web.archive.org/web/20260808154539/https://papers.dice-research.org/2024/ACL_LoResMT/presentation/public.pdf)
+- [BLINK: Blank Node Matching Using Embeddings (Alexander Becker, Mohamed Ahmed Sherif, Axel-Cyrille Ngonga Ngomo)](http://web.archive.org/web/20260808154539/https://papers.dice-research.org/2024/ISWC_BLINK/Presentation/presentation_public.pdf)
+- [ESLM: Improving Entity Summarization by Leveraging Language Models (Asep Fajar Firmansyah, Diego Mousallem, Axel-Cyrille Ngonga Ngomo)](http://web.archive.org/web/20260808154539/https://papers.dice-research.org/2024/ESWC_ESLM/presentation/presentation_public.pdf)
+- [FaVEL: Fact Validation Ensemble Learning (Umair Qudus, Franck Lionel Tatkeu Pekarou, Ana Alexandra Morim da Silva, Michael Röder, Axel-Cyrille Ngonga Ngomo)](http://web.archive.org/web/20260808154539/https://papers.dice-research.org/2024/EKAW_FaVeL/presentation/public.pdf)
+- [Explainable Integration of Knowledge Graphs using Large Language Models (Abdullah Fathi Ahmed, Asep Fajar Firmansyah, Mohamed Ahmed Sherif, Diego Mousallem, Axel-Cyrille Ngonga Ngomo)](http://web.archive.org/web/20260808154539/https://papers.dice-research.org/2023/NLDB_NMVLS/presentation/presentation_public.pdf)
+- [HybridFC: A Hybrid Fact-Checking Approach for Knowledge Graphs (Umair Qudus, Michael Röder, Muhammad Saleem, Axel-Cyrille Ngonga Ngomo)](http://web.archive.org/web/20260808154539/https://papers.dice-research.org/2022/ISWC_HybridFC/HybridFC-A_Hybrid_Fact-Checking_Approach_for_Knowledge_Graphs_slides_public.pdf)
+- [Applying Grammar-based Compression to RDF (Michael Röder, Philip Frerk, Felix Conrads, Axel-Cyrille Ngonga Ngomo)](http://web.archive.org/web/20260808154539/https://papers.dice-research.org/2021/ESWC2021_Compression/presentation/compression-presentation-public.pdf)
+- [GATES: Using Graph Attention Networks for Entity Summarization (Asep Fajar Firmansyah, Diego Moussallem, Axel-Cyrille Ngonga Ngomo)](http://web.archive.org/web/20260808154539/https://papers.dice-research.org/2021/KCAP2021_GATES/presentation/presentation_public.pdf)
+- [Using Compositional Embeddings for Fact Checking (Ana Alexandra Morim da Silva, Michael Röder, Axel-Cyrille Ngonga Ngomo)](http://web.archive.org/web/20260808154539/https://papers.dice-research.org/2021/ISWC2021_Esther/presentation/ESTHER_ISWC_2021_public.pdf)
+- [More examples at dice-research.org/publications](https://dice-research.org/publications/)
 
 ### Example slides
 
