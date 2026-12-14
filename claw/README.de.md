@@ -5,6 +5,8 @@
 
 Claw ist ein klares, minimalistisches Theme für [LaTeX-Beamer](https://ctan.org/pkg/beamer)-Präsentationen. Es enthält eine vollständige Beispielpräsentation, ein abgestimmtes Farbsystem, typografische Voreinstellungen, semantische Textbefehle, TikZ-Grafikstile, yEd-Paletten und eine Inkscape-Quelldatei für das Farbschema.
 
+<img src="examples/claw-overview.png" width="720" alt="Claw-LaTeX-Übersichtsfolie mit Textformatierung, Mathematik, einem Graphen und hervorgehobenem Code">
+
 Das Theme liegt in [`beamer/`](beamer/), die gerenderten Beispiel-Folien in [`examples/`](examples/), die Diagramm-Paletten in [`yed/`](yed/) und das Farbschema in [`colors/`](colors/).
 
 Das Template kann auch einfach in Online-LaTeX-Editoren wie [Overleaf](https://www.overleaf.com/) importiert werden: Projekt als ZIP-Archiv hochladen oder das Repository importieren und dort ohne lokale LaTeX-Installation kompilieren.
@@ -50,6 +52,20 @@ Die 16 Beispiel-Folien sind in der englischen Version eingebettet und hier direk
 | [14](examples/claw-slide-14.png) | Anhang: vordefinierte Light-Farben |
 | [15](examples/claw-slide-15.png) | Anhang: vordefinierte Hintergrundfarben |
 | [16](examples/claw-slide-16.png) | References-Frame mit Bibliografie-Einträgen |
+
+### Minimale Übersichtsbeispiele
+
+| Datei | Folien | Schwerpunkt |
+| --- | --- | --- |
+| [`claw-overview.tex`](examples/claw-overview.tex) | 1 | Text, Mathematik, Block, Graph und hervorgehobener Code |
+
+Gerenderte Versionen: [PNG](examples/claw-overview.png) und [PDF](examples/claw-overview.pdf).
+
+Kompilieren im Verzeichnis `examples/`:
+
+```bash
+pdflatex claw-overview.tex
+```
 
 ## Konfiguration
 
